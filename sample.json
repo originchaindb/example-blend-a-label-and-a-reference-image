@@ -1,0 +1,17 @@
+[
+  {
+    "id": "A",
+    "product": "Juice",
+    "colour": "Red"
+  },
+  {
+    "id": "B",
+    "product": "Tea",
+    "colour": "Green"
+  },
+  {
+    "id": "C",
+    "product": "Juice",
+    "colour": "Orange"
+  }
+]
