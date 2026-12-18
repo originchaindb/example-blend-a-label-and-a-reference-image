@@ -1,6 +1,6 @@
 # Blend a label and a reference image
 
-**Packaging design** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3510) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#blend-a-label-and-a-reference-image)
+**Packaging design** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3510)
 
 **Which package looks right and names the right drink?** A brand team wants a juice carton that looks like an orange reference image. Text matching and image matching each solve part of the request.
 
